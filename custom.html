@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Custom Orders · JOIRUSH</title>
+    <meta
+      name="description"
+      content="Commission a custom JOIRUSH piece — cookie wall art, Y2K jewelry, or sneakers. Handmade in Orlando. Erynn typically replies within a few hours on Etsy."
+    />
+    <meta name="theme-color" content="#09090b" />
+    <link rel="icon" href="images/brand/avatar.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="custom">
+    <a class="skip" href="#main">Skip to content</a>
+    <div id="site-nav"></div>
+    <main id="main">
+      <header class="page-hero">
+        <div>
+          <p class="kicker">Landing · Made to order</p>
+          <h1>Custom</h1>
+        </div>
+        <p class="lede">
+          Got a flavor or aesthetic in mind? Erynn will cook up something
+          unforgettable — a cookie in your bakery’s colors, a Tamagotchi choker,
+          custom sneakers, or a dessert you haven’t seen sculpted yet.
+        </p>
+      </header>
+
+      <section class="split">
+        <div>
+          <img
+            src="images/products/hot-pink-mm.jpg"
+            alt="Hot pink jumbo cookie — example of custom color work"
+            style="width: 100%; height: 100%; object-fit: cover; min-height: 360px"
+          />
+        </div>
+        <div class="split__copy">
+          <p class="kicker">How it works</p>
+          <h2>Send a brief. She sculpts the rest.</h2>
+          <ul class="spec-list">
+            <li>Mixed media wall art, jewelry, and sneakers</li>
+            <li>Typically replies within a few hours</li>
+            <li>Handmade in Florida, shipped with care</li>
+            <li>Made to order — returns are not accepted</li>
+            <li>Processing around 14 days once the piece is approved</li>
+          </ul>
+          <p class="form-note">
+            Prefer to skip the form?
+            <a href="https://www.etsy.com/shop/JOIRUSH" target="_blank" rel="noopener">Message the shop on Etsy</a>
+            or Instagram
+            <a href="https://www.instagram.com/joirushshop" target="_blank" rel="noopener">@joirushshop</a>.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <p class="kicker">Request form</p>
+          <h2 class="display" style="font-size: clamp(2.4rem, 7vw, 4rem); margin: 0.35rem 0 1.4rem">
+            What are we cooking up?
+          </h2>
+          <form class="form-grid" id="custom-form">
+            <label>
+              Name
+              <input type="text" name="name" required autocomplete="name" />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required autocomplete="email" />
+            </label>
+            <label>
+              Type
+              <select name="type" required>
+                <option value="Cookie wall art">Cookie wall art</option>
+                <option value="Y2K jewelry">Y2K jewelry</option>
+                <option value="Custom sneakers">Custom sneakers</option>
+                <option value="Something else sweet">Something else sweet</option>
+              </select>
+            </label>
+            <label>
+              Flavor, size, or vibe
+              <textarea name="notes" required placeholder="Hot pink bakery cookie, 16 inch, extra chips…"></textarea>
+            </label>
+            <button class="btn btn-lime" type="submit">Copy brief and open Etsy</button>
+            <p class="form-ok" id="form-ok">
+              Brief copied. Paste it into an Etsy message to Erynn.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="js/products.js"></script>
+    <script src="js/site.js"></script>
+  </body>
+</html>
